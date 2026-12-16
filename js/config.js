@@ -3,5 +3,5 @@
 window.PORTAL_CONFIG = {
   BACKEND_URL: ['localhost', '127.0.0.1'].includes(location.hostname)
     ? '/portal-backend'
-    : 'https://TU-PORTAL-BACKEND.onrender.com',
+    : 'https://portal-backend-s2ny.onrender.com/',
 }
